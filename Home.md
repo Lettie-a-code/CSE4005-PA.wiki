@@ -404,5 +404,216 @@ Fuzzy systems will trade a marginal amount of predictive accuracy for significan
    - Final report  
    - Presentation slide deck
 
+# 7.0 Final Deliverables (What You Turn In)
+
+By **Friday, May 1, 2026**, your team's GitHub repository must contain:
+
+---
+
+## Code & Reproducibility
+
+- Well-documented Jupyter Notebooks:
+  - `NN_Analysis.ipynb`
+  - `EA_Optimization.ipynb`
+  - `FS_Model.ipynb`
+  - `Final_Comparison.ipynb`
+  
+  All notebooks must execute end-to-end on **NRP JupyterHub**.
+
+- An `environment_summary.md` file documenting:
+  - NRP Jupyter image used  
+  - Python version  
+  - Key libraries and versions (e.g., output of `pip freeze`)
+
+- A `README.md` file with:
+  - Clear instructions for launching the NRP environment  
+  - Correct execution order of project notebooks  
+
+---
+
+## Final Written Report (PDF)
+
+A single cohesive document (approximately **10–15 pages**) including:
+
+- Introduction  
+- Methods (NN, EA, FS)  
+- Results & Comparison  
+- Discussion of Trade-offs  
+- Conclusion  
+
+---
+
+## Presentation Materials (PDF & Source)
+
+- Final slide deck (PDF)
+- Editable source version (e.g., PowerPoint or Google Slides export)
+- Materials prepared for in-class presentation and live demo
+
+---
+
+# 8.0 Grading Breakdown
+
+The project grade (**30% of course grade**) is distributed as follows:
+
+---
+
+## Grade Distribution
+
+1. **Technical Implementation & Correctness (40%)**
+   - Functional implementation of NN, EA, and FS
+   - Code quality
+   - Adherence to project specifications
+
+2. **Analysis & Evaluation (30%)**
+   - Depth of analysis
+   - Rigor of evaluation metrics
+   - Statistical comparison quality
+   - Strength of conclusions
+
+3. **Reproducibility & Documentation (20%)**
+   - Completeness of final report
+   - Clarity of notebooks
+   - Ability to replicate results on NRP JupyterHub
+
+4. **Teamwork & Presentation (10%)**
+   - Collaboration effectiveness
+   - Fulfillment of assigned roles
+   - Professionalism of final presentation and demo
+
+---
+
+> **Important:**  
+Students who do not use the required class engineering tools or fail to demonstrate expected competency (GitHub, MS Teams, NRP, CyberInfrastructure Expert Level, or Technology Expert Level) may receive up to a **50% reduction in total project points**.
+
+---
+
+# 9.0 Project Management Requirements
+
+Effective management is critical to the success of this large-scale team project.
+
+The **Project Manager (PM)** is responsible for the administrative and coordination tasks outlined below.
+
+---
+
+## 9.1 Initial Setup: Project Management Table
+
+By the end of Week 1, the Project Manager must create an organizational post in the designated **Canvas Discussion topic** for their team.
+
+The post must include a **Project Management Table** containing the following components:
+
+---
+
+## 1️⃣ Weekly Team Meeting Details
+
+- Permanent Zoom link
+- Explicit day and time  
+  (e.g., *Every Wednesday, 12:00 PM – 1:00 PM*)
+
+---
+
+## 2️⃣ Project Repository
+
+- Link to instructor-provided GitHub repository
+- Repository must store:
+  - Code
+  - Notebooks
+  - Diagrams
+  - Documentation
+  - Reports
+
+---
+
+## 3️⃣ Team Communication Channel
+
+- Link to official Microsoft Teams channel
+- Required platform for:
+  - Messaging
+  - Quick questions
+  - File sharing
+
+---
+
+## 4️⃣ Weekly Progress Demo Schedule
+
+- 10-minute update led by the Project Manager using the team’s current notebook
+
+- **Team 1:** Tuesdays, 5:00 PM – 5:10 PM  
+- **Team 2:** Thursdays, 5:00 PM – 5:10 PM  
+
+---
+
+## 5️⃣ Student Task Allocation Table
+
+Must include columns for each team member:
+
+- Student Name  
+- CSUSB Email  
+- Assigned Engineering Title & Sub-Role  
+- GitHub Contribution Status  
+- Status of Incremental Testing  
+- Prerequisites Completion Status  
+
+---
+
+## 6️⃣ Weekly Student Progress Sheet (Private)
+
+- Link to shared tracking sheet (Excel or Google Sheets)
+- Confidential — shared only with PM and Instructor
+- Updated after every official meeting
+
+Required columns:
+
+- Student Name  
+- Assigned Role & Weekly Task(s)  
+- Meeting Attendance (Present / Absent / Late)  
+- Task Status (Not Started / In Progress / Blocked / Completed)  
+- Contribution Summary  
+- Blockers / Issues  
+
+---
+
+## 9.2 Weekly Responsibilities & Final Evaluation
+
+The Project Manager must maintain all management documentation throughout the semester.
+
+At the end of each major phase (NN, EA, FS) and before final submission, the PM must submit a performance summary categorizing students into:
+
+1. **3 Outstanding Students**
+   - Exceptional skill, effort, and collaboration
+
+2. **3 Underperforming Students**
+   - Behind on tasks
+   - Poor attendance
+   - Low-quality work
+
+3. **All Remaining Students**
+   - Performing adequately at expected level
+
+Each categorization must include a clear, evidence-based justification.
+
+---
+
+## 9.3 Inter-Team Competition & Incentive
+
+A formal competition exists between **Team 1 and Team 2**.
+
+The winning team is determined by the instructor based on:
+
+- Overall quality
+- Innovation
+- Final integrated results
+
+---
+
+### 🎯 Incentive
+
+Every student categorized as **Outstanding** on the winning team will receive:
+
+- **+10 bonus points** applied to their project grade
+
+---
+
+> Only students formally identified as **Outstanding** are eligible for the bonus.
+> Students categorized as Underperforming or Adequate do not receive bonus points.
 
 
