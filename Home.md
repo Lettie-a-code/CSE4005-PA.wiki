@@ -3,7 +3,7 @@ Welcome to the CSE_5140_Team 2 wiki!
 
 # 🧠 # CSE 5140 Team 2 Project 
 
-## 🚀 **Project Overview & Objective**
+## 🧠 Introduction and Prerequisites
 
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
@@ -72,7 +72,8 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <a id="1"></a>
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
-## 🧠 Step 1: Introduction and Prerequisites
+
+## 🚀 **Project Overview & Objective**
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
