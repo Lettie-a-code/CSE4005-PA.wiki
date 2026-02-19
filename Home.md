@@ -57,7 +57,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 
 ### Project Steps Flowchart Diagram
 
-<img src="https://github.com/Lettie-a-code/CSE_5120_HW2/blob/main/image%20of%20project.png" alt="Chatbot Flowchart" width="400">
+<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/projSteps.png" alt="Chatbot Flowchart" width="400">
 ### Table of Contents
 
 1. [🧠 Step 1: Introduction and Prerequisites](#1)  
