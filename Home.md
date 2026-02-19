@@ -112,14 +112,14 @@ All major deliverables are due at **11:59 PM** on the specified Friday.
 | **In-Class** | Final Team Presentation & Live Demo                    | **Week of May 5 – May 7, 2026**      |
 
 
-# 👥 3.0 Team Structure & Roles
+# 👥 3.0 Team Structure & Ro
 
 -The class is divided into two large project teams: **Team 1(Groups 1-3)** and **Team 2 (Groups 4-6)**.  
 - To streamline collaboration and align with industry practice, all technical members will hold one of three primary engineering titles. 
 - Each title encompasses specialized sub-roles that define your core responsibilities.
 
 ---
-# 3.1 Engineering Title Structure
+## 3.1 Engineering Title Structure
 
 | Engineering Title | Number of Students | Sub-Role Specialization & Primary Duties |
 |------------------|-------------------|------------------------------------------|
@@ -135,47 +135,18 @@ All major deliverables are due at **11:59 PM** on the specified Friday.
 ## 3.2 Project Leadership Role
 **Project Manager (1 per team)**
 
-- **Primary:** Facilitates all team communication, maintains the master project timeline, and serves as the main point of contact for the instructor.
-- Maintains master project timeline  
-- Serves as instructor point of contact  
-
-### Presentation & Demo Leadership
-- Delivers weekly progress updates  
-- Leads final presentation and live demo  
-- Coordinates presentation materials with Support Engineers  
-
-### Owns
-- Meeting schedules  
-- Progress tracking  
-- Weekly updates  
-- Final presentation and demo  
-- Performance evaluations  
-
+-**Primary:** Facilitates all team communication, maintains the master project timeline, and serves as the main point of contact for the instructor.
+-**Presentation & Demo Leadership:** The PM is directly responsible for delivering the weekly progress updates to the instructor and leading the final team presentation and live demonstration. They will coordinate with Support Engineers (Visualization Specialist, Documentation Lead) to prepare these materials. 
+- **Owns** Meeting schedules, progress tracking, weekly update delivery, final presentation/demo, and performance evaluations
 ---
-
-####  Role Assignment: 
--Specific title and sub-role assignments for each student will be announced by the project manager, taking individual strengths and preferences into account where possible.
-The chatbot relies on:
-
+** Role Assignment:**Specific title and sub-role assignments for each student will be announced by the project manager, taking individual strengths and preferences into account where possible.
 ---
-# Required Technology Stack & Infrastructure
-
+# 🖥️ 4.0 Technologies & Infrastructure
 You are required to use the following stack, as covered in the prerequisites:
+-**Development**Python, Jupyter Notebook
+-**Version Control & Collaboration:** GitHub – a team repository supplied by the instructor
+-**Reproducibility & Deployment:**
 
----
-
-## 🛠 Development
-- **Python**
-- **Jupyter Notebook**
-
----
-
-## 🔄 Version Control & Collaboration
-- **GitHub** – Team repository supplied by the instructor
-
----
-
-## 🔁 Reproducibility & Deployment
 
 All project phases must be implemented and executed using:
 
