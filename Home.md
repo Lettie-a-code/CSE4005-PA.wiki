@@ -49,16 +49,14 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 
 ### Table of Contents
 
-1. [🧠 Step 1: Introduction and Prerequisites](#1)  
-2. [📦 Step 2: Importing and Explaining Required Libraries](#2)  
-3. [🔧 Step 3: Constants and Initial Setup](#3)  
-4. [🗄️ Step 4: Setting Up the Vector Database](#4)  
-5. [🔢 Step 5: Setting Up the Embedding Model](#5)  
-6. [🧹 Step 6: Cleaning and Processing Web Content](#6)  
-7. [✂️ Step 7: Splitting Text into Chunks](#7)  
-8. [💬 Step 8: Creating Chatbot Prompts](#8)  
-9. [🤖 Step 9: Initializing the Chatbot](#9)  
-10. [🏁 Step 10: Creating the Main Function](#10)  
+1. [🧠 Step 1.0: Project Overview & Objective](#1)  
+2. [📦 Step 2.0: Project Timeline & Key Dates](#2)  
+3. [🔧 Step 3.0:  Team Structure & Roles](#3)  
+4. [🗄️ Step 4.0:Technologies & Infrastructure](#4)  
+5. [🔢 Step 5.0: Datasets](#5) 
+6. [🧹 Step 6.0: Phase Specifications & Evaluation Rubric](#6)  
+7. [✂️ Step 7.0: Final Deliverables (What You Turn In)](#7)  
+8. [💬 Step 8: Grading Breakdwn](#8)   
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
