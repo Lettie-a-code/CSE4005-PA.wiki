@@ -46,7 +46,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <table style="width: 100%;">
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
-<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/image" width="400">
+
 ### Table of Contents
 
 1. [🧠 Step 1: Introduction and Prerequisites](#1)  
@@ -59,10 +59,17 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 8. [💬 Step 8: Creating Chatbot Prompts](#8)  
 9. [🤖 Step 9: Initializing the Chatbot](#9)  
 10. [🏁 Step 10: Creating the Main Function](#10)  
+</td>
+<td style="text-align: center; width: 50%; font-size: 18px;">
+
+### Project Steps
+<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/image"  alt="Project Steps" width="400">
+<img src="https://github.com/DrAlzahrani/Open-Source-LLM-RAG-Enhancement/blob/main/chatbot-flowchart.png" alt="Chatbot Flowchart" width="400">
 
 </td>
 </tr>
 </table>
+
 
 
 <a id="1"></a>
