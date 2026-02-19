@@ -7,6 +7,8 @@ Welcome to the CSE_5140_Team 2 wiki!
 
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
+Project focuses on following concepts:  
+
 1.  Core hands-on project for CSE 5140 involving large-team collaboration.
 
 2.  Design, implement, and rigorously compare Neural Networks, Evolutionary Algorithms, and Fuzzy Systems on a real-world dataset.
