@@ -88,8 +88,8 @@ The FAQ is considered part of the official project specification. In cases of am
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
-# 🚀 **1.0 Project Overview & Objective**
 
+# 1.0 Project Overview & Objective
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 # 1.0 Project Overview & Objective
 
