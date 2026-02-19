@@ -8,26 +8,7 @@ Welcome to the CSE_5140_Team 2 wiki!
 
 ## 🚀 **Project Overview & Objective**
 
-1.  Core hands-on project for CSE 5140 involving largeSkip to content
-Lettie-a-code
-CSE_5120_HW2
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Editing Home
- 
-Home
-Write
-Preview
-    Edit mode: 
-Markdown
+
 Welcome to the CSE_5140_Team 2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
