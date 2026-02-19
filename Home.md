@@ -245,5 +245,35 @@ Students may **not** request additional compute resources or alternative NRP ima
 - Local prototyping is permitted, but final results must come from NRP.
 - Use your team's GitHub repository for all code, notebooks, documentation.
 
+# 5.0 Datasets
+
+To enable a meaningful "competition" and comparison, each team will analyze a distinct, real-world tabular dataset.  
+No preprocessing is required; the data is provided in a clean, analysis-ready state.
+
+---
+
+## 📊 Team Datasets
+
+- **Team 1 Dataset:**  
+  [NYC Taxi Trip Duration](https://www.kaggle.com/c/nyc-taxi-trip-duration)  
+  → Predict `trip_duration` (in seconds)
+
+- **Team 2 Dataset:**  
+  [Chicago Divvy Bike Sharing](https://divvy-tripdata.s3.amazonaws.com/index.html)  
+  → Predict `tripduration` (in minutes)
+
+---
+
+## ⚖️ Fairness Protocol
+
+For a level comparison, both teams will:
+
+- Use an equivalent feature set  
+  (e.g., temporal features, distance/duration metrics)
+
+- Limit analysis to the first **1 million rows** of their respective dataset
+
+- Apply the same train/validation/test split ratio  
+  (e.g., **70/15/15**)
 
 
