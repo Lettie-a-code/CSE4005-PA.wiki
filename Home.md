@@ -46,15 +46,6 @@ The FAQ is considered part of the official project specification. In cases of am
 👉 **Read the full FAQ here:**  
 [Project Tech Details FAQ](Project-Tech-Details-FAQ)
 
-
-
-### Phases:
-
-1. [🧠 Phase 1 – Neural Networks: Friday, Feb 27, 2026
-2. [📦 Phase 2 – Evolutionary Algorithms: Friday, Mar 27, 2026  
-3. [🔧 Phase 3 – Fuzzy Systems: Friday, Apr 24, 2026
-4. [🗄️Final Phase – Integrated Presentation: Friday, May 1, 2026 
-
 ---
 
 <table style="width: 100%;">
@@ -128,42 +119,14 @@ All major deliverables are due at **11:59 PM** on the specified Friday.
 - Each title encompasses specialized sub-roles that define your core responsibilities.
 
 ---
+# 3.1 Engineering Title Structure
 
-## ✨ Engineering Title Structure
-# Team Structure
+| Engineering Title | Number of Students | Sub-Role Specialization & Primary Duties |
+|------------------|-------------------|------------------------------------------|
+| **AI Engineer** | 1–5 per team | **Specializes in core algorithm implementation.**<br><br>• **NN Specialist:** Implements & tunes neural network architectures.<br>• **EA Specialist:** Develops evolutionary algorithms for optimization.<br>• **FS Specialist:** Builds fuzzy inference systems & rule bases.<br>• **Integration Lead:** Ensures components work together; owns the main pipeline. |
+| **Data Engineer** | 1–5 per team | **Specializes in data, evaluation, and infrastructure.**<br><br>• **Data Analyst:** Performs EDA, feature engineering, and creates clean data splits.<br>• **MLOps Engineer:** Manages NRP JupyterHub environments, experiment reproducibility, and execution consistency.<br>• **Evaluation Specialist:** Designs metrics, runs statistical comparisons, and validates results.<br>• **Systems Coordinator:** Maintains GitHub repo, CI/CD checks, and project automation. |
+| **Support Engineer** | 1–5 per team | **Specializes in project assistance and augmentation.**<br><br>• **Research Assistant:** Helps AI/Data Engineers with literature review, debugging, and prototyping.<br>• **Documentation Lead:** Maintains master Jupyter notebooks and drafts the final report.<br>• **Visualization & Presentation Specialist:** Creates charts, diagrams, and assists the Project Manager in preparing presentation slides and demo assets.<br>• **QA Tester:** Designs and runs incremental tests for each phase. |
 
----
-
-## 🤖 AI Engineer (1–5 per team)
-**Focus:** Core algorithm implementation  
-
-### Sub-Roles
-- **NN Specialist** – Implements and tunes neural network architectures.  
-- **EA Specialist** – Develops evolutionary algorithms for optimization.  
-- **FS Specialist** – Builds fuzzy inference systems and rule bases.  
-- **Integration Lead** – Ensures all components work together and manages the main pipeline.
-
----
-
-## 📊 Data Engineer (1–5 per team)
-**Focus:** Data, evaluation, and infrastructure  
-
-### Sub-Roles
-- **Data Analyst** – Performs EDA, feature engineering, and prepares clean data splits.  
-- **MLOps Engineer** – Manages JupyterHub environments, experiment reproducibility, and execution consistency.  
-- **Evaluation Specialist** – Designs metrics, conducts statistical comparisons, and validates results.  
-- **Systems Coordinator** – Maintains GitHub repository, CI/CD checks, and project automation.
-
----
-
-## 🛠 Support Engineer (1–5 per team)
-**Focus:** Project support and augmentation  
-
-### Sub-Roles
-- **Research Assistant** – Assists with literature review, debugging, and prototyping.  
-- **Documentation Lead** – Maintains master notebooks and drafts the final report.  
-- **Visualization & Presentation Specialist** – Creates charts, diagrams, and presentation materials.  
-- **QA Tester** – Designs and executes incremental tests for each phase.
 
 ###### **Note:**
 The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill-set.
