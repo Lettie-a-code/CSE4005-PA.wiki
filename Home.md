@@ -36,6 +36,17 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 - A working Jupyter Notebook environment 📒  
 - Curiosity to learn something new! 🌟
 
+
+## 📘 Project Tech Details FAQ
+
+A companion document titled **“Project Tech Details FAQ”** is provided to clarify technical, methodological, fairness, and evaluation-related details of this project.
+
+The FAQ is considered part of the official project specification. In cases of ambiguity, students are expected to follow the guidance provided in the FAQ or explicitly justify any deviations in their final report.
+
+👉 **Read the full FAQ here:**  
+[Project Tech Details FAQ](Project-Tech-Details-FAQ)
+
+
 ### Phases:
 
 1. [🧠 Phase 1 – Neural Networks: Friday, Feb 27, 2026
