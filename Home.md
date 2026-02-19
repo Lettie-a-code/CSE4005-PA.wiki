@@ -128,15 +128,14 @@ All major deliverables are due at **11:59 PM** on the specified Friday.
 | **Support Engineer** | 1–5 per team | **Specializes in project assistance and augmentation.**<br><br>• **Research Assistant:** Helps AI/Data Engineers with literature review, debugging, and prototyping.<br>• **Documentation Lead:** Maintains master Jupyter notebooks and drafts the final report.<br>• **Visualization & Presentation Specialist:** Creates charts, diagrams, and assists the Project Manager in preparing presentation slides and demo assets.<br>• **QA Tester:** Designs and runs incremental tests for each phase. |
 
 
-###### **Note:**
-The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill-set.
+**Note:** The exact distribution (e.g., 4 AI, 5 Data, 5 Support) will be finalized based on final team size. All engineers are expected to collaborate across specializations. **Students are strongly encouraged to engage with at least one major task outside their primary specialty during the semester to broaden their CI skill-set.**
 
 ---
 
-## 📌 Project Manager (1 per team)
+## 3.2 Project Leadership Role
+**Project Manager (1 per team)**
 
-### Responsibilities
-- Facilitates team communication  
+- **Primary:** Facilitates all team communication, maintains the master project timeline, and serves as the main point of contact for the instructor.
 - Maintains master project timeline  
 - Serves as instructor point of contact  
 
