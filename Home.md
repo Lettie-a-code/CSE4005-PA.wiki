@@ -62,7 +62,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
 ### Project Steps
-<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/projSteps.png"  alt="Project Steps" width="400">
+<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/tableOfContents.png"  alt="Project Steps" width="400">
 </td>
 </tr>
 </table>
