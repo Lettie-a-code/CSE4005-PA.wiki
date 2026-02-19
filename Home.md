@@ -63,31 +63,27 @@ The FAQ is considered part of the official project specification. In cases of am
 
 ## Table of Contents
 
-1. 🧠 [Step 1.0: Project Overview & Objective](#10-project-overview--objective)
-2. 📅 [Step 2.0: Project Timeline & Key Dates](#20-project-timeline--key-dates)
-3. 👥 [Step 3.0: Team Structure & Roles](#30-team-structure--roles)
-4. 🖥 [Step 4.0: Technologies & Infrastructure](#40-technologies--infrastructure)
-5. 🗄 [Step 5.0: Datasets](#50-datasets)
-6. 📝 [Step 6.0: Phase Specifications & Evaluation Rubric](#60-phase-specifications--evaluation-rubric)
-7. ✂️ [Step 7.0: Final Deliverables (What You Turn In)](#70-final-deliverables-what-you-turn-in)
-8. 📊 [Step 8.0: Grading Breakdown](#80-grading-breakdown)
-9. ⚙️ [Step 9.0: Project Management Requirements](#90-project-management-requirements)
+1. [🧠 Step 1.0: Project Overview & Objective](#10-project-overview--objective)
+2. [📅 Step 2.0: Project Timeline & Key Dates](#20-project-timeline--key-dates)
+3. [👥 Step 3.0: Team Structure & Roles](#30-team-structure--roles)
+4. [🖥️ Step 4.0: Technologies & Infrastructure](#40-technologies--infrastructure)
+5. [🗄️ Step 5.0: Datasets](#50-datasets)
+6. [📝 Step 6.0: Phase Specifications & Evaluation Rubric](#60-phase-specifications--evaluation-rubric)
+7. [✂️ Step 7.0: Final Deliverables (What You Turn In)](#70-final-deliverables-what-you-turn-in)
+8. [📊 Step 8.0: Grading Breakdown](#80-grading-breakdown)
+9. [⚙️ Step 9.0: Project Management Requirements](#90-project-management-requirements)
 
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
-
 ### Project Steps
 <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/projectSteps.png"  alt="Project Steps" width="400">
 </td>
 </tr>
 </table>
-
 <a id="1"></a>
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
-
-
-# 1.0 Project Overview & Objective
+# 🧠 1.0 Project Overview & Objective
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 This is the core, hands-on component of **CSE 5140**. You will work in a large team to design, implement, and rigorously compare the three main pillars of **Computational Intelligence**:
@@ -110,7 +106,7 @@ The project culminates in:
 - 📄 A comprehensive final report  
 - 🎤 A team presentation  
 
-# 2.0 Project Timeline & Key Dates
+# 📅 2.0 Project Timeline & Key Dates
 
 All major deliverables are due at **11:59 PM** on the specified Friday.
 
