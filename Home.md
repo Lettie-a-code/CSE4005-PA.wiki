@@ -46,27 +46,6 @@ The FAQ is considered part of the official project specification. In cases of am
 👉 **Read the full FAQ here:**  
 [Project Tech Details FAQ](Project-Tech-Details-FAQ)
 
-# 1.0 Project Overview & Objective
-
-This is the core, hands-on component of **CSE 5140**. You will work in a large team to design, implement, and rigorously compare the three main pillars of **Computational Intelligence**:
-
-- **Neural Networks (NN)**
-- **Evolutionary Algorithms (EA)**
-- **Fuzzy Systems (FS)**
-
-These methods will be applied to a real-world dataset.
-
-The goal is to move beyond theory by addressing:
-
-- Implementation challenges  
-- Performance evaluation  
-- Practical trade-offs between **accuracy**, **computational cost**, and **model interpretability**
-
-The project culminates in:
-
-- 🎯 A live demonstration  
-- 📄 A comprehensive final report  
-- 🎤 A team presentation  
 
 
 ### Phases:
@@ -102,14 +81,33 @@ The project culminates in:
 </tr>
 </table>
 
-
-
 <a id="1"></a>
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
 ## 🚀 **Project Overview & Objective**
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
+# 1.0 Project Overview & Objective
+
+This is the core, hands-on component of **CSE 5140**. You will work in a large team to design, implement, and rigorously compare the three main pillars of **Computational Intelligence**:
+
+- **Neural Networks (NN)**
+- **Evolutionary Algorithms (EA)**
+- **Fuzzy Systems (FS)**
+
+These methods will be applied to a real-world dataset.
+
+The goal is to move beyond theory by addressing:
+
+- Implementation challenges  
+- Performance evaluation  
+- Practical trade-offs between **accuracy**, **computational cost**, and **model interpretability**
+
+The project culminates in:
+
+- 🎯 A live demonstration  
+- 📄 A comprehensive final report  
+- 🎤 A team presentation  
 
 
 ## 🤔 Team Structure & Roles
