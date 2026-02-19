@@ -264,16 +264,145 @@ No preprocessing is required; the data is provided in a clean, analysis-ready st
 
 ---
 
-## ⚖️ Fairness Protocol
+##  **Fairness Protocol**: For a level comparison, both teams will:
 
-For a level comparison, both teams will:
+1.  Use an equivalent feature set  (e.g., temporal features, distance/duration metrics)  
 
-- Use an equivalent feature set  
-  (e.g., temporal features, distance/duration metrics)
+2.  Limit analysis to the first **1 million rows** of their respective dataset
 
-- Limit analysis to the first **1 million rows** of their respective dataset
+3.  Apply the same train/validation/test split ratio (e.g., **70/15/15**).
 
-- Apply the same train/validation/test split ratio  
-  (e.g., **70/15/15**)
+  
+
+# 6.0 Project Phases & Evaluation
+
+---
+
+# 6.1 Phase 1: Neural Networks (NN)
+
+## Research Questions
+
+1. **RQ1:** How well can a neural network model predict the target variable from this tabular data?
+
+2. **RQ2:** Which features contribute most to the model's predictive performance?
+
+---
+
+## Hypothesis (H1)
+
+A properly tuned neural network will outperform a classical baseline model (e.g., linear or logistic regression).
+
+---
+
+## Completion Criteria (What You Must Deliver)
+
+1. A fully implemented **NN model** (e.g., using PyTorch).
+
+2. An implemented **baseline model** (e.g., Linear Regression) for comparison.
+
+3. Analysis of feature importance (e.g., SHAP, permutation importance, or weights).
+
+4. Evaluation metrics:
+   - RMSE  
+   - MAE  
+   - R²  
+   - MAPE (for normalized cross-dataset comparison in the final phase)
+
+5. Results must be reproducible from your team’s Jupyter Notebook on **NRP.ai**.
+
+---
+
+# 6.2 Phase 2: Evolutionary Algorithms (EA)
+
+## Research Question
+
+3. **RQ3:** Can evolutionary algorithms improve neural network performance through hyperparameter or feature subset optimization?
+
+---
+
+## Hypothesis (H2)
+
+EA-optimized models will achieve a statistically significant improvement over the default or hand-tuned NN from Phase 1.
+
+---
+
+## Completion Criteria
+
+1. Implementation of an **Evolutionary Algorithm** (e.g., Genetic Algorithm) applied to optimize:
+   - NN hyperparameters
+   - Feature selection (optional)
+
+2. Visualization of fitness convergence over generations.
+
+3. Quantified performance gain (Δ) between:
+   - Baseline NN
+   - EA-optimized NN
+
+4. Execution under a fixed computational budget:
+   - Defined population size
+   - Defined number of generations
+   - Instructor-defined cap (e.g., max 50 generations, population size 100)
+
+---
+
+# 6.3 Phase 3: Fuzzy Systems (FS)
+
+## Research Question
+
+4. **RQ4:** Can a fuzzy logic system produce competitive predictive results while offering superior interpretability?
+
+---
+
+## Hypothesis (H3)
+
+Fuzzy systems will trade a marginal amount of predictive accuracy for significantly greater model interpretability and actionable insight.
+
+---
+
+## Completion Criteria
+
+1. Implementation of a **Fuzzy Inference System** (e.g., using scikit-fuzzy) for prediction.
+
+2. Documentation of the fuzzy ruleset generated or designed.
+
+3. Evaluation of predictive performance against the NN/EA models.
+
+4. Qualitative analysis of interpretability:
+   - Clarity of rules
+   - Logical transparency
+   - Actionable insight
+
+---
+
+# 6.4 Final Phase: Integrated Comparison & Reporting
+
+## Research Questions
+
+5. **RQ5:** What are the practical trade-offs between accuracy, optimization cost, and interpretability for NN, EA, and FS on this problem?
+
+   > Comparison must use normalized metrics (e.g., R², MAPE) and relative improvement over baselines — not absolute RMSE/MAE values.
+
+6. **RQ6:** Based on the evidence, which CI approach is most suitable for this specific dataset and application context, and why?
+
+---
+
+## Completion Criteria
+
+1. A side-by-side comparison table of:
+   - Accuracy metrics
+   - Runtime
+   - Resource usage
+   - Interpretability score
+
+2. Statistical validation of performance differences:
+   - Paired t-test  
+   - OR bootstrap confidence intervals
+
+3. A conclusive, evidence-based argument answering RQ5 & RQ6.
+
+4. A professionally prepared:
+   - Final report  
+   - Presentation slide deck
+
 
 
