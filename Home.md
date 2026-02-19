@@ -50,14 +50,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-
-
-</td>
-<td style="text-align: center; width: 50%; font-size: 18px;">
-
-### Project Steps Flowchart Diagram
-
-<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/projSteps.png" alt="Chatbot Flowchart" width="400">
+<img src="" width="400">
 ### Table of Contents
 
 1. [🧠 Step 1: Introduction and Prerequisites](#1)  
