@@ -56,7 +56,8 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 5. [🔢 Step 5.0: Datasets](#5) 
 6. [🧹 Step 6.0: Phase Specifications & Evaluation Rubric](#6)  
 7. [✂️ Step 7.0: Final Deliverables (What You Turn In)](#7)  
-8. [💬 Step 8: Grading Breakdwn](#8)   
+8. [💬 Step 8.0: Grading Breakdwn](#8) 
+9. [🤖 Step 9.0: Project Management Requirements](#9)
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
