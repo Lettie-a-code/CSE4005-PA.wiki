@@ -61,8 +61,6 @@ The FAQ is considered part of the official project specification. In cases of am
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-### Table of Contents
-
 ## Table of Contents
 
 1. 🧠 [Step 1.0: Project Overview & Objective](#10-project-overview--objective)
@@ -91,7 +89,6 @@ The FAQ is considered part of the official project specification. In cases of am
 
 # 1.0 Project Overview & Objective
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
-# 1.0 Project Overview & Objective
 
 This is the core, hands-on component of **CSE 5140**. You will work in a large team to design, implement, and rigorously compare the three main pillars of **Computational Intelligence**:
 
