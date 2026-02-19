@@ -1,7 +1,7 @@
 Welcome to the CSE_5140_Team 2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
-# 🧠 Enhancing Large Language Models (LLMs) Using Retrieval-Augmented Generation (RAG)
+# 🧠 # CSE 5140 Team 2 Project 
 
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
