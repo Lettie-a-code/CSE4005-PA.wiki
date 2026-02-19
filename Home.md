@@ -109,6 +109,21 @@ The project culminates in:
 - 📄 A comprehensive final report  
 - 🎤 A team presentation  
 
+# 2.0 Project Timeline & Key Dates
+
+All major deliverables are due at **11:59 PM** on the specified Friday.
+
+---
+
+| Phase        | Topic                                                   | Deliverable Due Date                  |
+|-------------|----------------------------------------------------------|---------------------------------------|
+| **Phase 1** | Neural Networks (NN) Implementation & Report           | **Friday, February 27, 2026**        |
+| **Phase 2** | Evolutionary Algorithms (EA) Implementation & Report   | **Friday, March 27, 2026**           |
+| **Phase 3** | Fuzzy Systems (FS) Implementation & Report             | **Friday, April 24, 2026**           |
+| **Final Phase** | Integrated Comparison Report & Presentation Materials | **Friday, May 1, 2026**              |
+| **In-Class** | Final Team Presentation & Live Demo                    | **Week of May 5 – May 7, 2026**      |
+
+
 
 ## 🤔 Team Structure & Roles
 -The class is divided into two large project teams: Team 1(Groups 1-3) and Team 2 (Groups 4-6).  
