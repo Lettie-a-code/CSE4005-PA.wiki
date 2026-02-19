@@ -63,15 +63,18 @@ The FAQ is considered part of the official project specification. In cases of am
 
 ### Table of Contents
 
-1. [🧠 Step 1.0: Project Overview & Objective](#1)  
-2. [📦 Step 2.0: Project Timeline & Key Dates](#2)  
-3. [🔧 Step 3.0:  Team Structure & Roles](#3)  
-4. [🗄️ Step 4.0:Technologies & Infrastructure](#4)  
-5. [🔢 Step 5.0: Datasets](#5) 
-6. [🧹 Step 6.0: Phase Specifications & Evaluation Rubric](#6)  
-7. [✂️ Step 7.0: Final Deliverables (What You Turn In)](#7)  
-8. [💬 Step 8.0: Grading Breakdwn](#8) 
-9. [🤖 Step 9.0: Project Management Requirements](#9)
+## Table of Contents
+
+1. 🧠 [Step 1.0: Project Overview & Objective](#10-project-overview--objective)
+2. 📅 [Step 2.0: Project Timeline & Key Dates](#20-project-timeline--key-dates)
+3. 👥 [Step 3.0: Team Structure & Roles](#30-team-structure--roles)
+4. 🖥 [Step 4.0: Technologies & Infrastructure](#40-technologies--infrastructure)
+5. 🗄 [Step 5.0: Datasets](#50-datasets)
+6. 📝 [Step 6.0: Phase Specifications & Evaluation Rubric](#60-phase-specifications--evaluation-rubric)
+7. ✂️ [Step 7.0: Final Deliverables (What You Turn In)](#70-final-deliverables-what-you-turn-in)
+8. 📊 [Step 8.0: Grading Breakdown](#80-grading-breakdown)
+9. ⚙️ [Step 9.0: Project Management Requirements](#90-project-management-requirements)
+
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
@@ -86,6 +89,7 @@ The FAQ is considered part of the official project specification. In cases of am
 
 
 # 🚀 **1.0 Project Overview & Objective**
+# 1.0 Project Overview & Objective
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 # 1.0 Project Overview & Objective
 
