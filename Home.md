@@ -3,9 +3,6 @@ Welcome to the CSE_5140_Team 2 wiki!
 
 # 🧠 # CSE 5140 Team 2 Project 
 
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-
 ## 🚀 **Project Overview & Objective**
 
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
@@ -49,8 +46,7 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 <table style="width: 100%;">
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
-
-<img src="" width="400">
+<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/image" width="400">
 ### Table of Contents
 
 1. [🧠 Step 1: Introduction and Prerequisites](#1)  
