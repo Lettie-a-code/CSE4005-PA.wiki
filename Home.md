@@ -8,35 +8,7 @@ Welcome to the CSE_5140_Team 2 wiki!
 
 ## 🚀 **Project Overview & Objective**
 
-1.  Core hands-on project for CSE 5140 involving largeSkip to content
-Lettie-a-code
-CSE_5120_HW2
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Editing Home
- 
-Home
-Write
-Preview
-    Edit mode: 
-Markdown
-Welcome to the CSE_5140_Team 2 wiki!
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-# 🧠 Enhancing Large Language Models (LLMs) Using Retrieval-Augmented Generation (RAG)
-
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-
-## 🚀 **Project Overview & Objective**
 
 1.  Core hands-on project for CSE 5140 involving large-team collaboration.
 
@@ -65,12 +37,6 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 - A working Jupyter Notebook environment 📒  
 - Curiosity to learn something new! 🌟
 
----
-
-<table style="width: 100%;">
-<tr>
-<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
-
 ### Phases:
 
 1. [🧠 Phase 1 – Neural Networks: Friday, Feb 27, 2026
@@ -78,12 +44,32 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 3. [🔧 Phase 3 – Fuzzy Systems: Friday, Apr 24, 2026
 4. [🗄️Final Phase – Integrated Presentation: Friday, May 1, 2026 
 
+---
+
+<table style="width: 100%;">
+<tr>
+<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
+
+
+
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
-### Chatbot Flowchart Diagram
+### Project Steps Flowchart Diagram
 
 <img src="https://github.com/Lettie-a-code/CSE_5120_HW2/blob/main/image%20of%20project.png" alt="Chatbot Flowchart" width="400">
+### Table of Contents
+
+1. [🧠 Step 1: Introduction and Prerequisites](#1)  
+2. [📦 Step 2: Importing and Explaining Required Libraries](#2)  
+3. [🔧 Step 3: Constants and Initial Setup](#3)  
+4. [🗄️ Step 4: Setting Up the Vector Database](#4)  
+5. [🔢 Step 5: Setting Up the Embedding Model](#5)  
+6. [🧹 Step 6: Cleaning and Processing Web Content](#6)  
+7. [✂️ Step 7: Splitting Text into Chunks](#7)  
+8. [💬 Step 8: Creating Chatbot Prompts](#8)  
+9. [🤖 Step 9: Initializing the Chatbot](#9)  
+10. [🏁 Step 10: Creating the Main Function](#10)  
 
 </td>
 </tr>
