@@ -145,37 +145,46 @@ All major deliverables are due at **11:59 PM** on the specified Friday.
 
 You are required to use the following stack, as covered in the prerequisites:
 
-- **Development:** Python, Jupyter Notebook
+- **Development**
+  - Python
+  - Jupyter Notebook
 
-- **Version Control & Collaboration:** GitHub – a team repository supplied by the instructor
+- **Version Control & Collaboration**
+  - GitHub – team repository supplied by the instructor
 
-- **Reproducibility & Deployment:**
-  - All project phases must be implemented and executed using: **NRP JupyterHub** with the **NRP Stack PyTorch2** environment.   
-    
-    To ensure fairness and reproducibility:
+- **Reproducibility & Deployment**
+  - All project phases must be implemented and executed using:
+    - **NRP JupyterHub**
+    - **NRP Stack PyTorch2 environment**
+
+  - To ensure fairness and reproducibility:
     - **Final experiments, comparative runs, and all reported results must be executed on NRP.**
-    - **All teams will use the same NRP compute configuration (GPU, CPU, and RAM), pre-selected and managed by the instructor.**
-    - **Jupyter notebooks must execute end-to-end without manual intervention** (e.g., no interactive tuning during final runs).
-    **Docker is not required and will not be used for this project.**
-      -**High-Performance Execution:** [NRP.ai](https://nrp.ai) (National Research Platform)
-      -**AI Assistance:** CSUSB ChatGPT Edu (for coding help, research, writing, and brainstorming)
-      - **Students may not request additional compute resources or alternative NRP images** without explicit instructor approval.
+    - All teams will use the same NRP compute configuration (GPU, CPU, RAM), pre-selected and managed by the instructor.
+    - Jupyter notebooks must execute end-to-end without manual intervention (e.g., no interactive tuning during final runs).
 
-### To Ensure Fairness and Reproducibility
+  - Docker is not required and will not be used for this project.
 
-- Final experiments, comparative runs, and all reported results **must be executed on NRP**.
+- **High-Performance Execution**
+  - [NRP.ai](https://nrp.ai) (National Research Platform)
 
-- All teams will use the same NRP compute configuration (**GPU, CPU, and RAM**) pre-selected and managed by the instructor.
+- **AI Assistance**
+  - CSUSB ChatGPT Edu (for coding help, research, writing, and brainstorming)
 
-- Jupyter notebooks must execute **end-to-end without manual intervention** (no interactive tuning during final runs).
+- **Restrictions**
+  - Students may not request additional compute resources or alternative NRP images without explicit instructor approval.
 
-- **Docker is not required and will not be used** for this project.
+---
 
-- **High-Performance Execution:** [NRP.ai](https://nrp.ai) (National Research Platform)
+## Infrastructure Rules
 
+- Each student has an individual [NRP.ai](https://nrp.ai) account under the instructor’s namespace.
 
+- Final experiments and comparative runs must be executed on **NRP.ai** to ensure a fair and consistent computational environment.
+  - Local prototyping is permitted.
+  - Final reported results must come from NRP.
 
-- Students may **not request additional compute resources or alternative NRP images** without explicit instructor approval.
+- Use your team’s GitHub repository for all code, notebooks, and documentation.
+
 
 ---
 
