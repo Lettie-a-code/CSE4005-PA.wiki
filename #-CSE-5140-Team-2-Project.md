@@ -35,18 +35,28 @@ This hands-on team project for CSE 5140 involves designing, implementing, and co
 - A working Jupyter Notebook environment 📒  
 - Curiosity to learn something new! 🌟
 
----
-
-<table style="width: 100%;">
-<tr>
-<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
-
 ### Phases:
 
 1. [🧠 Phase 1 – Neural Networks: Friday, Feb 27, 2026
 2. [📦 Phase 2 – Evolutionary Algorithms: Friday, Mar 27, 2026  
 3. [🔧 Phase 3 – Fuzzy Systems: Friday, Apr 24, 2026
-4. [🗄️Final Phase – Integrated Presentation: Friday, May 1, 2026 
+4. [🗄️Final Phase – Integrated Presentation: Friday, May 1, 2026
+---
+
+<table style="width: 100%;">
+<tr>
+<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
+ 
+1. [🧠 Step 1: Introduction and Prerequisites](#1)  
+2. [📦 Step 2: Importing and Explaining Required Libraries](#2)  
+3. [🔧 Step 3: Constants and Initial Setup](#3)  
+4. [🗄️ Step 4: Setting Up the Vector Database](#4)  
+5. [🔢 Step 5: Setting Up the Embedding Model](#5)  
+6. [🧹 Step 6: Cleaning and Processing Web Content](#6)  
+7. [✂️ Step 7: Splitting Text into Chunks](#7)  
+8. [💬 Step 8: Creating Chatbot Prompts](#8)  
+9. [🤖 Step 9: Initializing the Chatbot](#9)  
+10. [🏁 Step 10: Creating the Main Function](#10)
 
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
