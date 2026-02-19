@@ -164,9 +164,17 @@ You are required to use the following stack, as covered in the prerequisites:
 ### To Ensure Fairness and Reproducibility
 
 - Final experiments, comparative runs, and all reported results **must be executed on NRP**.
+
 - All teams will use the same NRP compute configuration (**GPU, CPU, and RAM**) pre-selected and managed by the instructor.
+
 - Jupyter notebooks must execute **end-to-end without manual intervention** (no interactive tuning during final runs).
+
 - **Docker is not required and will not be used** for this project.
+
+- **High-Performance Execution:** [NRP.ai](https://nrp.ai) (National Research Platform)
+
+
+
 - Students may **not request additional compute resources or alternative NRP images** without explicit instructor approval.
 
 ---
@@ -179,7 +187,7 @@ You are required to use the following stack, as covered in the prerequisites:
 ## 🤖 AI Assistance
 - **CSUSB ChatGPT Edu** (for coding help, research, writing, and brainstorming)
 
----
+-**AI Assistance:** CSUSB ChatGPT Edu (for coding help, research, writing, and brainstorming)
 
 # Infrastructure Rules
 
