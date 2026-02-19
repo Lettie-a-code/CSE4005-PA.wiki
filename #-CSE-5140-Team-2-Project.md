@@ -1,23 +1,14 @@
-Welcome to the CSE_5140_Team 2 wiki!
+CSE 5140 – Computational Intelligence Project Specification
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
-# 🧠 Team 2 Wiki
-
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-
-## 🚀 **Project Overview & Objective**
-
-
-Welcome to the CSE_5140_Team 2 wiki!
-<div style="border-top: 8px solid black; margin: 20px 0;"></div>
-
-# 🧠 Enhancing Large Language Models (LLMs) Using Retrieval-Augmented Generation (RAG)
+# 🧠 Project Specification
 
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 
 ## 🚀 **Project Overview & Objective**
+
+<div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 1.  Core hands-on project for CSE 5140 involving large-team collaboration.
 
