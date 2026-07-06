@@ -10,3 +10,8 @@
 |-------|--------------|---------|
 | Research Path Visualizer | <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg"  width="200"> | Anchored image inside table for documentation or README. 
 |
+## Two Columns
+
+| Research Journey Snapshot | Notes |
+|--------------|-------|
+| <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="400"> | Visualizes how research questions, papers, and decisions are connected.
