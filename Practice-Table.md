@@ -17,7 +17,7 @@
 | <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="400"> | Visualizes how research questions, papers, and decisions are connected.
 
 ### Three Columns
-
+| Section | Content |
 |---------|---------|
 | **Topic** | Research Journey Snapshot |
 | **Image** | <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="450"> |
