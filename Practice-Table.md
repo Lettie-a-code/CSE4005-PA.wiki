@@ -25,6 +25,6 @@
 
 | Research Journey Snapshot |
 |---------------------------|
-| <img src="img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="450"> |
+| <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="450"> |
 | Visualizes how research questions, papers, and decisions are connected. |
 
