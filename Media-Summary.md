@@ -1,6 +1,6 @@
 # Media Summary
 
-## Research Decision Tracker
+# Research Decision Tracker
 
 ### A Local-First Research Concierge for Academic Literature Reviews
 
