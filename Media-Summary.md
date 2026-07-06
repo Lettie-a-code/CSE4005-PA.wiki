@@ -1,11 +1,14 @@
 # Media Summary
+
 ## Research Decision Tracker
+
 ### A Local-First Research Concierge for Academic Literature Reviews
-- Research doesn't fail because we forget papers.
-- Research fails because we forget why we chose them.
+
+ 👉 Research doesn't fail because we forget papers.
+ 👉 Research fails because we forget why we chose them.
 
 
-<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/kag_imag/titlePage.png" width="450"> 
+<img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/kag_imag/titlePage.png" width="650"> 
 
 | Problem |
 |---------------------------|
@@ -32,7 +35,8 @@
 | <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/kag_imag/TimelineJournal.png" width="450"> |
 | Maintains a chronological history of the research journey for future review and collaboration. |
 
+
 | Reproducibility |
 |---------------------------|
-| <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/IntreactiveResearchPathVisualizer.jpg" width="450"> |
+| <img src="https://github.com/Lettie-a-code/CSE4005-PA/blob/main/kag_imag/exportTracker.png" width="450"> |
 | Exports research artifacts into reusable formats such as Markdown and BibTeX. |
